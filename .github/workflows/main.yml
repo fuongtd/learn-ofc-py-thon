@@ -9,6 +9,7 @@ on:
     - 'v*'
   #  branches: 
   #    - master
+  workflow_dispatch:     # "Run workflow"
   schedule:
     - cron: "0 7-17/1,*/1 * * 1-6"
   watch:
